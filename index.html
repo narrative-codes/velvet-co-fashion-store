@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>velvet & Co fashion store.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <!--NAVBAR-->
+    <nav class="navbar">
+        <div class="logo">velvet & Co</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-bag-shopping" id="carticon">
+                <span class="cart-count">0</span>
+            </i>
+            <i class="fa-solid fa-bars" id="hamburger"></i>
+        </div>
+    </nav>
+    <!--HERO SECTION-->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-tag">New Collection 2026</p>
+            <h1>Wear your <span>story</span></h1>
+            <p class="hero-sub">Minimal. Bold. Timeless.</p>
+            <div class="hero-btns">
+                <a href="#collections" class="btn-primary">Shop Now</a>
+                <a href="#about" class="btn-primary">Our Story</a>
+            </div>
+        </div>
+    </section>
+    <!--FILTER SECTION-->
+    <section class="collections" id="collections">
+        <h2>Our Collections</h2>
+        <div class="filter-btns">
+            <button class="filter-btn-active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="women">Women</button>
+            <button class="filter-btn" data-filter="men">Men</button>
+            <button class="filter-btn" data-filter="sale">sale</button>
+        </div>
+        <!--PRODUCTS GRID-->
+        <div class="products-grid">
+            <div class="product-card" data-category="women">
+                <div class="product-img">
+                    <img src="https://i.pinimg.com/736x/46/7d/66/467d66c90c4193f45202bcd6c8e1b72a.jpg">
+                    alt="Dress">
+                    <button class="add-cart-btn" data-name="Floral Dress" data-price="2999">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3>Floral Dress</h3>
+                    <p class="price">Rs. 2,999</p>
+                </div>
+            </div>
+            <div class="product-card" data-category="women">
+                <div class="product-img">
+                    <img src="https://i.pinimg.com/736x/98/ab/53/98ab531970872b4d9798bec5970f28a1.jpg"
+                        alt="Office wear Outfit">
+                    <button class="add-cart-btn" data-name="office wear outfit" data-price="4999">Add to cart</button>
+                </div>
+                <div class="product-info">
+                    <h3>Office wear Outfit</h3>
+                    <p class="price">Rs.4,999</p>
+                </div>
+            </div>
+            <div class="product-card" data-category="men">
+                <div class="product-img">
+                    <img src="https://i.pinimg.com/1200x/94/b8/0f/94b80f020c2f0b7fd9fb505ddabb229e.jpg"
+                        alt="mens casual trauser">
+                    <button class="add-cart-btn" data-name="mens casual trauser" data-price="2999">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3>Mens casual Trauser</h3>
+                    <p class="price">Rs.2,999</p>
+                </div>
+            </div>
+            <div class="product-card" data-category="women">
+                <div class="product-img">
+                    <img src="https://i.pinimg.com/736x/59/1e/14/591e145190d99f4f1c34ccdbb466ddb4.jpg"
+                        alt="modest outfit">
+                    <button class="add-cart-btn" data-name="modest outfit" data-price="6999">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3>Modest Outfit</h3>
+                    <p class="price">Rs.6,999</p>
+                </div>
+            </div>
+            <div class="product-card" data-category="men">
+                <div class="product-img">
+                    <img src="https://i.pinimg.com/736x/43/17/de/4317de914de46510827a00449aa0a7de.jpg">
+                    alt="jacket">
+                    <button class="add-cart-btn" data-name="Slim jacket" data-price="4999">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3>Slim jacket</h3>
+                    <p class="price">Rs. 4,999</p>
+                </div>
+            </div>
+            <div class="product-card" data-category="women">
+                <div class="product-img">
+                    <img src="https://i.pinimg.com/736x/07/6c/03/076c03b02ebe94a567b9a18f3a9cd2c0.jpg" alt="Top">
+                    <button class="add-cart-btn" data-name=" Casual Top" data-price="1499">Add to cart</button>
+                </div>
+                <div class="product-info">
+                    <h3>Casual Top</h3>
+                    <p class="price">Rs. 1,499</p>
+                </div>
+            </div>
+            <div class="product-card" data-category="sale">
+                <div class="product-img">
+                    <img src="https://i.pinimg.com/736x/a6/29/07/a62907dd8591944dccf6cb42a7d95163.jpg" alt="jeans">
+                    <button class="add-cart-btn" data-name="classic jeans" data-price="1999">Add to cart</button>
+                </div>
+                <div class="product-info">
+                    <h3>Classic jean</h3>
+                    <p class="price">Rs. 1,999 <span class="old-price">Rs. 3,500 </span></p>
+                </div>
+            </div>
+            <div class="product-card" data-category="men">
+                <div class="product-img">
+                    <img src="https://plus.unsplash.com/premium_photo-1673356301535-2cc45bcc79e4?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzN8fHNoaXJ0c3xlbnwwfHwwfHx8MA%3D%3D"
+                        alt="shirt">
+                    <button class="add-cart-" data-name="formal shirt" data-price="2499"></button>
+                </div>
+                <div class="product-info">
+                    <h3>Formal Shirt</h3>
+                    <p class="price">Rs. 2,499</p>
+                </div>
+            </div>
+            <div class="product-card" data-category="sale">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1605131545453-6044234368a6?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fHBhamFtYXN8ZW58MHx8MHx8fDA%3D"
+                        alt="top & pajama">
+                    <button class="add-cart-btn" data-name="top & pajama" data-price="3999">Add to cart</button>
+                </div>
+                <div class="product-info">
+                    <h3>Top & pajama</h3>
+                    <p class="product-price">Rs. 3,999 <span class="old-price">Rs. 5,999</span></p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!--CART SIDEBAR-->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>your Cart</h3>
+            <i class="fa-solid fa-xmark" id="closeCart"></i>
+        </div>
+        <div class="crat-items" id="crat-items">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">Rs. 0</span>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+    <!--NEWSLETTER-->
+    <section class="newsletter" id="Contact">
+        <h2>Stay in style</h2>
+        <p>Subscribe for exclusive deals and new arrivals</p>
+        <div class="newsletter-form">
+            <input type="email" id="emailInput" placeholder="Enter your email">
+            <button onclick="subscribe()">Subscribe</button>
+        </div>
+        <p class="success-msg" id="successMsg"></p>
+    </section>
+    <!--FOOTER-->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Velevet & Co</h3>
+                <p>Minimal. Bold. Timeless.</p>
+
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-social">
+                <h4>Follow us</h4>
+                <div class="social-icons">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-tiktok"></i>
+
+                </div>
+            </div>
+        </div>
+        <p class="footer-bottom">&copy; 2026 velvet & Co. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
